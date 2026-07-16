@@ -1,0 +1,111 @@
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Registration Form</h2>
+
+<form onsubmit="return registration();">
+
+<table>
+
+<tr>
+<td><label>First Name <span>*</span></label></td>
+<td>
+<input type="text" id="firstName">
+</td>
+<td><p id="fnameError"></p></td>
+</tr>
+
+<tr>
+<td><label>Last Name <span>*</span></label></td>
+<td>
+<input type="text" id="lastName">
+</td>
+<td><p id="lnameError"></p></td>
+</tr>
+
+<tr>
+<td><label>Student ID <span>*</span></label></td>
+<td>
+<input type="text" id="studentId">
+</td>
+<td><p id="idError"></p></td>
+</tr>
+
+<tr>
+<td><label>Email <span>*</span></label></td>
+<td>
+<input type="text" id="email">
+</td>
+<td><p id="emailError"></p></td>
+</tr>
+
+<tr>
+<td><label>Credit Completed <span>*</span></label></td>
+<td>
+<input type="number" id="credit">
+</td>
+<td><p id="creditError"></p></td>
+</tr>
+
+<tr>
+<td><label>Department <span>*</span></label></td>
+<td>
+<select id="department">
+<option value="">Select</option>
+<option>CSE</option>
+<option>CS</option>
+<option>SE</option>
+<option>EEE</option>
+<option>BBA</option>
+</select>
+</td>
+<td><p id="deptError"></p></td>
+</tr>
+
+<tr>
+<td colspan="3" align="center">
+<button>Submit</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+<h3>Registered Students</h3>
+
+<table border="1" width="100%">
+
+<thead>
+
+<tr>
+
+<th>First Name</th>
+<th>Last Name</th>
+<th>Student ID</th>
+<th>Email</th>
+<th>Credit</th>
+<th>Department</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentList">
+
+</tbody>
+
+</table>
+
+</div>
+
+</body>
+</html>
